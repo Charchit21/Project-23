@@ -1,0 +1,68 @@
+<html>
+<head>
+  <title>Project</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .section { margin-bottom: 20px; }
+    h2 { color: greenyellow; }
+  </style>
+</head>
+<body>
+
+  <h1>School Data</h1>
+
+  <div class="section">
+    <h2>Object Access </h2>
+    <p id="objectDisplay"></p>
+  </div>
+
+  <div class="section">
+    <h2>Array Access </h2>
+    <p id="arrayDisplay"></p>
+  </div>
+
+  <div class="section">
+    <h2>Join</h2>
+    <p id="joinDisplay"></p>
+  </div>
+
+  <div class="section">
+    <h2>Pop</h2>
+    <p id="popDisplay"></p>
+  </div>
+
+  <script>
+
+    const student = {
+      name: "Alice Johnson",
+      age: 20,
+      course: "Computer Science"
+    };
+
+    
+    const studentNames = ["Alice", "Bob", "Charlie", "David", "Eva"];
+
+    
+    document.getElementById("objectDisplay").innerHTML = 
+      "Name: " + student.name + "<br>" +
+      "Age: " + student.age + "<br>" +
+      "Course: " + student.course;
+
+    
+    document.getElementById("arrayDisplay").innerHTML = 
+      "First Student: " + studentNames[0] + "<br>" +
+      "Third Student: " + studentNames[2];
+
+    
+    document.getElementById("joinDisplay").innerHTML = 
+      "All Students (joined by comma): " + studentNames.join(", ");
+
+    
+    const removedStudent = studentNames.pop();
+    document.getElementById("popDisplay").innerHTML = 
+      "Removed Student: " + removedStudent + "<br>" +
+      "Updated List: " + studentNames.join(", ");
+  </script>
+
+</body>
+</html>
